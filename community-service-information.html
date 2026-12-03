@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Community Service Index</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="64x64" href="images/favicon-64.png">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -20,7 +23,8 @@
             background: var(--accent-dark);
             padding: 1rem 1.5rem;
         }
-        .brand { color: white; text-decoration: none; font-weight: 700; }
+        .brand { color: white; text-decoration: none; font-weight: 700; display: flex; align-items: center; }
+        .brand img { height: 42px; width: auto; display: block; }
         .nav-controls { position: relative; }
         .menu-toggle { display: flex; flex-direction: column; gap: 4px; background: transparent; border: none; cursor: pointer; padding: 0.25rem; }
         .menu-toggle span { display: block; width: 24px; height: 2px; background: white; border-radius: 2px; }
@@ -54,7 +58,7 @@
 <body>
     <header>
         <nav class="top-nav" aria-label="Main navigation">
-            <a class="brand" href="index.html">Pensacola Volunteer Hub</a>
+            <a class="brand" href="index.html"><img src="images/pensacola-volunteer-hub-logo-badge.png" alt="Pensacola Volunteer Hub"></a>
             <div class="nav-controls">
                 <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Open navigation menu">
                     <span></span>

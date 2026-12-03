@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bright Futures</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="64x64" href="images/favicon-64.png">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -25,7 +28,10 @@
             color: white;
             text-decoration: none;
             font-weight: 700;
+            display: flex;
+            align-items: center;
         }
+        .brand img { height: 42px; width: auto; display: block; }
         .nav-controls {
             position: relative;
         }
@@ -107,6 +113,21 @@
             padding-bottom: 0.6rem;
             margin-bottom: 0.9rem;
         }
+        .notice {
+            background: #fff4e5;
+            border: 1px solid #f0b94d;
+            border-left: 4px solid #d9872a;
+            border-radius: 8px;
+            padding: 0.9rem 1.1rem;
+            margin-top: 1rem;
+            color: #6b4400;
+        }
+        .notice p {
+            margin: 0;
+        }
+        .notice strong {
+            color: #8a5a00;
+        }
         h1, h2, h3 {
             font-family: "Lora", Georgia, serif;
             color: #2f7d5f;
@@ -128,7 +149,7 @@
 </head>
 <body>
     <nav class="top-nav" aria-label="Main navigation">
-        <a class="brand" href="index.html">Pensacola Volunteer Hub</a>
+        <a class="brand" href="index.html"><img src="images/pensacola-volunteer-hub-logo-badge.png" alt="Pensacola Volunteer Hub"></a>
         <div class="nav-controls">
             <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Open navigation menu">
                 <span></span>
@@ -148,6 +169,9 @@
         <div class="top-box">
             <h1>Bright Futures</h1>
             <p>To receive the Bright Futures scholarship, students should stay on track academically, meet the required GPA and test score standards, complete the necessary community service hours, and submit all forms on time. Planning early and keeping organized records can help students meet each requirement successfully.</p>
+            <div class="notice">
+                <p><strong>Important:</strong> Hours completed during the school day do not count toward Bright Futures community service hours.</p>
+            </div>
         </div>
 
         <div class="bottom-row">
@@ -170,7 +194,12 @@
                 <div class="card-header">
                     <h2>Required Paperwork</h2>
                 </div>
-                <p>Students should prepare their transcript, test scores, residency information, and any required signatures before applying.</p>
+                <p>Students should bring printed copies of these forms with them to all community service engagements.</p>
+                <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+                    <a href="documents/service-proposal.pdf" target="_blank" rel="noopener noreferrer">Download the Service Proposal form</a>
+                    <a href="documents/service-reflection.pdf" target="_blank" rel="noopener noreferrer">Download the Service Reflection form</a>
+                    <a href="documents/service-log.pdf" target="_blank" rel="noopener noreferrer">Download the Service Log form</a>
+                </div>
             </div>
         </div>
     </main>
